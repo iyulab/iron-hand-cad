@@ -4,9 +4,9 @@ version = 4
 
 [[package]]
 name = "iron-diff-cad"
-version = "0.14.0"
+version = "0.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "932663fbe2c0b0680b896b76a69f6e3b4ee7681d6f1f16908c90629ebb49dab4"
+checksum = "19c5abc1ebc708cb7d8c8dc2f050f79dc3b58dfa4b9a9b4631f811dcf2c15119"
 dependencies = [
  "serde",
  "serde_json",
@@ -15,7 +15,7 @@ dependencies = [
 
 [[package]]
 name = "iron-hand-cad"
-version = "0.12.0"
+version = "0.13.0"
 dependencies = [
  "iron-diff-cad",
  "iron-scout-cad",
@@ -26,9 +26,9 @@ dependencies = [
 
 [[package]]
 name = "iron-scout-cad"
-version = "0.16.0"
+version = "0.17.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f357881fff305c3b9eb161975c0bd4c032ed041760d2f98be49d61866c6424a8"
+checksum = "a16b16ac05d5daf4609af541ef5b594d05c528c0fa2ab278e65b08ae1276d27b"
 dependencies = [
  "serde",
  "uncad-model",
@@ -120,9 +120,9 @@ dependencies = [
 
 [[package]]
 name = "uncad-model"
-version = "0.12.0"
+version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a200d1dd3c19b70e4576add486f318b301997696603550118ab80b6e13fe123a"
+checksum = "fac8bc9e8489068d701a3b1d1e31d4a1d679acce59598ec2535ea8e8eb897180"
 dependencies = [
  "serde",
  "serde_json",

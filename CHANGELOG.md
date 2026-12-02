@@ -7,6 +7,13 @@ bumps the minor version.
 
 ## [Unreleased]
 
+## [0.13.0] - 2026-12-02
+
+### Changed
+
+- Built on `iron-diff-cad` 0.15.0, `iron-scout-cad` 0.17.0 and `uncad-model` 0.13.0. The model's types are part of this crate's interface, so a program
+  that uses this crate with `uncad-model` moves both to the new version together; nothing else in the crate changes.
+
 ## [0.12.0] - 2026-11-05
 
 ### Changed
