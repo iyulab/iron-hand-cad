@@ -28,11 +28,11 @@ iter_over_hash_type = "warn"
 # The model the drawing is expressed in. A version dependency, never a path:
 # this crate must build from a standalone checkout.
 uncad-model = "0.13.0"
-serde = { version = "1.0.229", features = ["derive"] }
+serde = { version = "1.0.230", features = ["derive"] }
 # The value a field is set to is given in the model's own JSON form, and the
 # edit is carried out on that form: one field vocabulary for the editor and
 # for the diff that verifies it.
-serde_json = { version = "1.0.151", features = ["float_roundtrip"] }
+serde_json = { version = "1.0.157", features = ["float_roundtrip"] }
 
 [dev-dependencies]
 # Whether an edit did exactly what was asked is established by the numeric
